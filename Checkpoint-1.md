@@ -3,18 +3,18 @@
 **Project Name:**
 
 **Team Members and Roles**
-* Dhruv Bais -
-* Aaron Chang -
-* Joon Lee -
-* Jeesoo Min -
-* Olanike Oyedele -
-* Eyob Thaddeous -
-* Jeffrey Zhang -
+* Dhruv Bais 
+* Aaron Chang 
+* Joon Lee 
+* Jeesoo Min 
+* Olanike Oyedele 
+* Eyob Thaddeous 
+* Jeffrey Zhang 
 
 
 **Development Cycle**
 
-For our Scrum cycle, we will have 1 week sprints where we focus on a set amount of tasks for that week. We also have one hour weekly meetings on Wednesdays during our lab section, in person, to discuss the upcoming sprint and decide what tasks we have to have completed by the end of that week. We also have triweekly meetings at [] p.m. that usually last about 10 to 15 minutes. In these meetings, each of the team members will give a quick recap on the progress they have made and if there are any preventions to progress. The short meetings will be online.
+For our Scrum cycle, we will have 1 week sprints where we focus on a set amount of tasks for that week. We also have one hour weekly meetings on Wednesdays during our lab section, in person, to discuss the upcoming sprint and decide what tasks we have to have completed by the end of that week. We also have triweekly meetings at 1 p.m. that usually last about 15 to 20 minutes. In these meetings, each of the team members will give a quick recap on the progress they have made and if there are any preventions to progress. The short meetings will be online.
 
 
 **Sprint Schedule and Goals**
