@@ -11,6 +11,8 @@
 * Eyob Thaddeous 
 * Jeffrey Zhang 
 
+**Project Description**
+Implement a Proof of Concept (PoC) for a web application for a functioning Hardware-as-a-Service (HaaS) system. The app will support multiple new and currents users and also the checking out and in of hardware sets. It will also have a collection of datasets available for download.
 
 **Development Cycle**
 
