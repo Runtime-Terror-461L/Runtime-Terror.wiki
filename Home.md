@@ -1,1 +1,1 @@
-Welcome to the Runtime-Terror wiki!
+> Look to the Checkpoints on the side for more information ->
