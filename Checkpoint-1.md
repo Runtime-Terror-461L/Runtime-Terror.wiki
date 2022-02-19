@@ -34,6 +34,13 @@ For our Scrum cycle, we will have 1 week sprints where we focus on a set amount 
 
 GitHub: https://github.com/alswltn8888/EE461L.git
 
+**User Stories**
+
+We will have multiple features that we want to implement and create user-stories that will fit the needs for the features. During development, we will complete these tasks one by one.
+
+https://github.com/orgs/Runtime-Terror-461L/projects/1
+
+
 
 **Planned Tools**
 
@@ -42,6 +49,8 @@ We will use React.JS to create the web user interface, communicate with MongoDB 
 
 
 **Testing Process**
+
+For now, our testing will consist of manual testing for a week, testing input and output and the response of the webpage. We will also use PyTests for automated testing.
 
 # Stakeholder Needs -> System Requirements
 
@@ -60,12 +69,15 @@ Create a Proof of Concept (PoC) for an app for a functioning Hardware-as-a-Servi
 
 
 **System Requirements**
-Project completed in an organized manner and on time
-Front-end web application for users to interact with to check out hardware
-Decent UI with easy website navigation
-Basic web security by encrypting username and password
-Ability to create new projects and access existing projects
-Back-end application that has a database that stores login credentials and the checkout history for users
+
+1. The application must have a front-end web application for users to interact with to check out hardware
+2. The application must have a decent UI with easy website navigation
+3. The application must have  basic web security by encrypting username and password
+4. The application must have the ability to create new projects and access existing projects
+5. The application must include a back-end that has a database that stores login credentials and the checkout history for users
+6. The application will be hosted on cloud for remote accessibility
+7. The application will work reliably at all times
+8. The application shall have downloadable datasets stored on the database and accessible from the webpage
 
 
 # High Level Sketch
