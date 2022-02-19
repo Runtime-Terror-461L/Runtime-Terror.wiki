@@ -38,7 +38,7 @@ GitHub: https://github.com/alswltn8888/EE461L.git
 
 We will have multiple features that we want to implement and create user-stories that will fit the needs for the features. During development, we will complete these tasks one by one.
 
-https://github.com/orgs/Runtime-Terror-461L/projects/1
+https://github.com/Runtime-Terror-461L/Runtime-Terror/projects/1
 
 
 
