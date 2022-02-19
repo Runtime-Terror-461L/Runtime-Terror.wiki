@@ -1,6 +1,6 @@
 # Project Plan
 
-**Project Name:**
+**Project Name:** Runtime Terror Hardware-as-a-Service System
 
 **Team Members and Roles**
 * Dhruv Bais 
