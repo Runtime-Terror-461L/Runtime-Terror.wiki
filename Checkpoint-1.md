@@ -44,7 +44,7 @@ We will use React.JS to create the web user interface, communicate with MongoDB 
 
 
 **Project Description**
-
+Create a Proof of Concept (PoC) for an app for a functioning Hardware-as-a-Service (HaaS) system to enable users to achieve the following Stakeholder Needs (SN)
 
 **Stakeholder Needs**
 
