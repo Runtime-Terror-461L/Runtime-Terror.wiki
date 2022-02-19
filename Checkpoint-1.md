@@ -54,3 +54,10 @@ We will use React.JS to create the web user interface, communicate with MongoDB 
 4. Maintain and be able to view the status of all hardware resources in the system
 5. 
 
+# High Level Sketch
+![Screenshot (48)](https://user-images.githubusercontent.com/93624235/154776719-65fdccb9-ca22-45e9-aa69-4db97a512617.png)
+![Screenshot (49)](https://user-images.githubusercontent.com/93624235/154776756-003ef4dd-a6a6-4c8a-adda-105d575fda8c.png)
+![Screenshot (50)](https://user-images.githubusercontent.com/93624235/154776790-9c201395-674d-4f1a-b4ac-9cbc0d8f2650.png)
+![Screenshot (51)](https://user-images.githubusercontent.com/93624235/154776811-0ba37773-f9a6-4e8e-9f15-a7289fb89b4d.png)
+![Screenshot (53)](https://user-images.githubusercontent.com/93624235/154776873-6ce0609c-6472-4c84-a9ed-3f37f862aff7.png)
+
