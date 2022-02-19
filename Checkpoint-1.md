@@ -19,15 +19,15 @@ For our Scrum cycle, we will have 1 week sprints where we focus on a set amount 
 
 **Sprint Schedule and Goals**
 
-* Sprint 1 (2/22-2/28):
+* Sprint 1 (2/22-2/28): Basic Hello World communication between webpage and database through back end
 
-* Sprint 2 (2/28-3/7):
+* Sprint 2 (2/28-3/7): Approximately half of back end done with a temporary UI
 
-* Sprint 3 (3/7-3/14):
+* Sprint 3 (3/7-3/14): Majority of back end done with a fully functioning UI
 
-* Sprint 4 (3/14-3/21):
+* Sprint 4 (3/14-3/21): Complete back end and UI, have downloadable databases
 
-* Sprint 5 (3/21-3/28):
+* Sprint 5 (3/21-3/28): Testing
 
 GitHub: https://github.com/alswltn8888/EE461L.git
 
@@ -52,7 +52,17 @@ We will use React.JS to create the web user interface, communicate with MongoDB 
 2. Have the webpage hosted remotely on the Cloud
 3. Create and maintain secure user information
 4. Maintain and be able to view the status of all hardware resources in the system
-5. 
+5. Check-in the resources and get status of all hardware resources in the system
+
+
+**System Requirements**
+Project completed in an organized manner and on time
+Front-end web application for users to interact with to check out hardware
+Decent UI with easy website navigation
+Basic web security by encrypting username and password
+Ability to create new projects and access existing projects
+Back-end application that has a database that stores login credentials and the checkout history for users
+
 
 # High Level Sketch
 ![Screenshot (48)](https://user-images.githubusercontent.com/93624235/154776719-65fdccb9-ca22-45e9-aa69-4db97a512617.png)
