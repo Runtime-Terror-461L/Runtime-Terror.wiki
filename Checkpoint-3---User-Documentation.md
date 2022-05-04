@@ -1,4 +1,5 @@
 **About Us Page**
+
 Upon loading up the webpage, the user is greeted with a welcome page where they will be able to view an ‘About Us’ section. The ‘About Us’ page contains information about the developer group of the HaaS web application.
 
 
@@ -6,6 +7,7 @@ Upon loading up the webpage, the user is greeted with a welcome page where they 
 
 
 **Downloadable Datasets**
+
 Without the need to create an account, the user can download Kaggle datasets from our web application.
 To download a chosen dataset, navigate to the ‘Datasets’ page.
 Click ‘Datasets’ on the navigation bar.
@@ -14,7 +16,8 @@ Click ‘Download’ on the right-most column of the table on the row of the cor
 
 ***
 
-Authentication
+**Authentication**
+
 If the user has not previously created an account for the web application, they will be required to sign up and sign in to access the project.
 To create an account, the user can utilize the navigation bar.
 Click ‘Sign Up’ on the navigation bar.
@@ -34,7 +37,8 @@ Now, the user can access the projects.
 
 ***
 
-Projects
+**Projects**
+
 Once the user has signed in successfully, they will be able to access the ‘Projects’ page.
 On this page, the user will be able to create a new project or join an existing one.
 To create a new project:
@@ -51,7 +55,8 @@ Once the project the user wants to view has been added to the table of ‘Existi
 
 ***
 
-Projects Detail
+**Projects Detail**
+
 Upon selecting the project of the choice of the user, the user can access the ‘Project Details’ of the respective project. The project selected is indicated on the left side of the screen with its name, ID, and description.
 On this page, the user can check out and check in available hardware sets for that project.
 To check out any available hardware sets:
