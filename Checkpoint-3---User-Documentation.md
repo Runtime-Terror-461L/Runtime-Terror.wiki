@@ -1,11 +1,11 @@
-About Us Page
+**About Us Page**
 Upon loading up the webpage, the user is greeted with a welcome page where they will be able to view an ‘About Us’ section. The ‘About Us’ page contains information about the developer group of the HaaS web application.
 
 
 ***
 
 
-Downloadable Datasets
+**Downloadable Datasets**
 Without the need to create an account, the user can download Kaggle datasets from our web application.
 To download a chosen dataset, navigate to the ‘Datasets’ page.
 Click ‘Datasets’ on the navigation bar.
