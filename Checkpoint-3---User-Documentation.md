@@ -9,6 +9,7 @@ Upon loading up the webpage, the user is greeted with a welcome page where they 
 **Downloadable Datasets**
 
 Without the need to create an account, the user can download Kaggle datasets from our web application.
+
 To download a chosen dataset, navigate to the ‘Datasets’ page.
 
 
@@ -21,18 +22,19 @@ To download a chosen dataset, navigate to the ‘Datasets’ page.
 **Authentication**
 
 If the user has not previously created an account for the web application, they will be required to sign up and sign in to access the project.
+
 To create an account, the user can utilize the navigation bar.
 
 
 1. Click ‘Sign Up’ on the navigation bar.
 2. Enter all of the necessary information (full name, email, password).
 3. Click ‘Sign Up’ on the bottom of the form.
-
-If the user has previously created an account with the same email, the web application will return an error, “The email is already in use.”
+> If the user has previously created an account with the same email, the web application will return an error, “The email is already in use.”
 
 
 
 Once an account has successfully been created, the user can now sign in.
+
 To sign in to an existing account, the user can utilize the navigation bar.
 
 
@@ -40,6 +42,7 @@ To sign in to an existing account, the user can utilize the navigation bar.
 2. Enter all of the necessary corresponding information (email, password).
 3. Click ‘Sign In’ on the bottom of the form.
 If successful, the web application will return a message, “Successfully signed into [Email].”
+
 Now, the user can access the projects.
 
 ***
@@ -48,6 +51,7 @@ Now, the user can access the projects.
 
 Once the user has signed in successfully, they will be able to access the ‘Projects’ page.
 On this page, the user will be able to create a new project or join an existing one.
+
 To create a new project:
 
 1. On the left-most form of the ‘Projects’ page, fill in the necessary information (name of the project, a unique project ID).
@@ -56,7 +60,8 @@ To create a new project:
 
 The newly created project should be available on the table of ‘Existing Projects’.
 
-To join a project created by another user,
+
+To join a project created by another user:
 
 1. On the right-most form, enter the project ID corresponding to the project created by the other user.
 2. Click ‘Confirm’.
