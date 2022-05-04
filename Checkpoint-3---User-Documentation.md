@@ -7,7 +7,7 @@ Upon loading up the webpage, the user is greeted with a welcome page where they 
 
 
 **Downloadable Datasets**
-
+![](https://github.com/Runtime-Terror-461L/Runtime-Terror/blob/main/wiki_imgs/datasets.PNG)
 Without the need to create an account, the user can download Kaggle datasets from our web application.
 
 To download a chosen dataset, navigate to the ‘Datasets’ page.
@@ -25,7 +25,7 @@ If the user has not previously created an account for the web application, they 
 
 To create an account, the user can utilize the navigation bar.
 
-
+![](https://github.com/Runtime-Terror-461L/Runtime-Terror/blob/main/wiki_imgs/sign_up.PNG)
 1. Click ‘Sign Up’ on the navigation bar.
 2. Enter all of the necessary information (full name, email, password).
 3. Click ‘Sign Up’ on the bottom of the form.
@@ -38,7 +38,7 @@ Once an account has successfully been created, the user can now sign in.
 
 To sign in to an existing account, the user can utilize the navigation bar.
 
-
+![](https://github.com/Runtime-Terror-461L/Runtime-Terror/blob/main/wiki_imgs/sign_in.PNG)
 1. Click ‘Sign In’ on the navigation bar.
 2. Enter all of the necessary corresponding information (email, password).
 3. Click ‘Sign In’ on the bottom of the form.
@@ -49,6 +49,7 @@ Now, the user can access the projects.
 ***
 
 **Projects**
+![](https://github.com/Runtime-Terror-461L/Runtime-Terror/blob/main/wiki_imgs/Projects.PNG)
 
 Once the user has signed in successfully, they will be able to access the ‘Projects’ page.
 On this page, the user will be able to create a new project or join an existing one.
