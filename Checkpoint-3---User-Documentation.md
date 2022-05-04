@@ -32,8 +32,9 @@ To create an account, the user can utilize the navigation bar.
 > If the user has previously created an account with the same email, the web application will return an error, “The email is already in use.”
 
 
-
 Once an account has successfully been created, the user can now sign in.
+
+
 
 To sign in to an existing account, the user can utilize the navigation bar.
 
@@ -59,6 +60,7 @@ To create a new project:
 2. Click ‘Confirm’.
 
 The newly created project should be available on the table of ‘Existing Projects’.
+
 
 
 To join a project created by another user:
